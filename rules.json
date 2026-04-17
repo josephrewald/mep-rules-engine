@@ -1,0 +1,44 @@
+{
+  "systems": {
+    "water": {
+      "min_diameter_mm": 15,
+      "max_diameter_mm": 300,
+      "min_fall": null,
+      "max_fall": null,
+      "elbow_angles_deg": [45, 90],
+      "min_leg_mm": 100
+    },
+    "sewer": {
+      "min_diameter_mm": 100,
+      "max_diameter_mm": 600,
+      "min_fall": "1:80",
+      "max_fall": "1:40",
+      "elbow_angles_deg": [45, 90],
+      "min_leg_mm": 200
+    },
+    "gas": {
+      "min_diameter_mm": 15,
+      "max_diameter_mm": 150,
+      "min_fall": null,
+      "max_fall": null,
+      "elbow_angles_deg": [45, 90],
+      "min_leg_mm": 100
+    },
+    "supply_air": {
+      "min_diameter_mm": 150,
+      "max_diameter_mm": 1200,
+      "min_fall": null,
+      "max_fall": null,
+      "elbow_angles_deg": [45, 90],
+      "min_leg_mm": 300
+    },
+    "return_air": {
+      "min_diameter_mm": 150,
+      "max_diameter_mm": 1200,
+      "min_fall": null,
+      "max_fall": null,
+      "elbow_angles_deg": [45, 90],
+      "min_leg_mm": 300
+    }
+  }
+}
